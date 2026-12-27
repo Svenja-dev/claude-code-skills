@@ -333,4 +333,4 @@ npx playwright test tests/e2e/visual-regression.spec.ts --update-snapshots
 - [OWASP LLM Top 10 2025](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)
 - [Playwright Best Practices](https://playwright.dev/docs/best-practices)
 - [Stripe Webhook Security](https://stripe.com/docs/webhooks/signatures)
-- [Vercel Preview URL Polling](https://github.com/marketplace/actions/vercel-preview-url-with-status-polling)
+- [Wait for Vercel Preview Deployment](https://github.com/marketplace/actions/wait-for-vercel-preview-deployment)
